@@ -1,0 +1,244 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Greenden - Plant Store</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+    </style>
+</head>
+
+<body class="bg-white">
+
+    <!-- Navbar -->
+    <nav class="bg-[#D1FAE5] p-4 flex justify-between items-center shadow">
+        <h1 class="text-2xl font-medium">GREENDEN</h1>
+
+        <div class="flex gap-6 text-gray-700">
+            <a href="#home" class="hover:text-green-800">Home</a>
+            <a href="#products" class="hover:text-green-800">Products</a>
+            <a href="#contact" class="hover:text-green-800">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="bg-[#D1FAE5] px-8 md:px-16 py-5 flex flex-col md:flex-row items-center justify-between gap-8">
+
+        <div class="md:w-1/2">
+            <p class="mb-5">We Offer You a Wide range Of Artificial And natural Flowers</p>
+
+            <h2 class="text-4xl font-bold mb-5">
+                Plants For Your Interior
+            </h2>
+
+            <div class="flex gap-2">
+                <button class="bg-black text-white px-4 py-3 rounded hover:bg-green-900">
+                    Shop Now
+                </button>
+
+                <button class="border border-black px-4 py-3 rounded hover:bg-white">
+                    Watch Video
+                </button>
+            </div>
+
+            <p class="mt-6">
+                160+ Plant Species | 100+ Clients
+            </p>
+        </div>
+
+        <div class="md:w-1/2 flex justify-center">
+            <img
+                src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?w=700"
+                class="w-full max-w-sm h-[330px] object-cover"
+                alt="Indoor plant">
+        </div>
+
+    </section>
+
+    <!-- About Us -->
+    <section class="py-6 px-5 text-center">
+
+        <h2 class="text-3xl font-bold">About Us</h2>
+
+        <p class="mb-7">
+            this site is those who admire the beauty harmony of nature
+        </p>
+
+        <div class="grid md:grid-cols-3 gap-10">
+
+            <div class="border border-black p-4">
+                <i data-lucide="files" class="w-16 h-16 mx-auto"></i>
+
+                <h3 class="text-xl font-semibold">larg assosment</h3>
+
+                <p>
+                    Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+                    Perspiciatis doloribus ex voluptatum repudiandae, quas
+                    cupiditate odio quae quo. Quam consequuntur eum esse nemo
+                    illo vel? In provident perferendis libero? Porro.
+                </p>
+            </div>
+
+            <div class="border border-black p-4">
+                <i data-lucide="refresh-cw" class="w-16 h-16 mx-auto"></i>
+
+                <h3 class="text-xl font-semibold">Free And Fast Shipping</h3>
+
+                <p>
+                    Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+                    Perspiciatis doloribus ex voluptatum repudiandae, quas
+                    cupiditate odio quae quo. Quam consequuntur eum esse nemo
+                    illo vel? In provident perferendis libero? Porro.
+                </p>
+            </div>
+
+            <div class="border border-black p-4">
+                <i data-lucide="phone-call" class="w-16 h-16 mx-auto"></i>
+
+                <h3 class="text-xl font-semibold">24/7</h3>
+
+                <p>
+                    Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+                    Perspiciatis doloribus ex voluptatum repudiandae, quas
+                    cupiditate odio quae quo. Quam consequuntur eum esse nemo
+                    illo vel? In provident perferendis libero? Porro.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Best Seller -->
+    <section id="products" class="py-6 px-5 text-center">
+
+        <h2 class="text-3xl font-bold mb-4">Best Seller</h2>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-7">
+
+            <div>
+                <img src="https://images.unsplash.com/photo-1494972308805-463bc619d34e?w=500"
+                    class="w-full h-64 object-cover">
+                <p class="mt-2">rose plant</p>
+                <p>$20</p>
+            </div>
+
+            <div>
+                <img src="https://images.unsplash.com/photo-1509423350716-97f9360b4e09?w=500"
+                    class="w-full h-64 object-cover">
+                <p class="mt-2">green plant</p>
+                <p>$20</p>
+            </div>
+
+            <div>
+                <img src="https://images.unsplash.com/photo-1509423350716-97f9360b4e09?w=500"
+                    class="w-full h-64 object-cover">
+                <p class="mt-2">succulent plant</p>
+                <p>$20</p>
+            </div>
+
+            <div>
+                <img src="https://images.unsplash.com/photo-1485955900006-10f4d324d411?w=500"
+                    class="w-full h-64 object-cover">
+                <p class="mt-2">flower plant</p>
+                <p>$20</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Customer Reviews -->
+    <section class="px-3 py-4">
+
+        <h2 class="text-3xl font-bold text-center mb-5">
+            Customer Reviews
+        </h2>
+
+        <div class="bg-[#065F46] text-white p-4 mb-5">
+            <p>
+                Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+                Minus unde veritatis distinctio dignissimos maxime quia
+                itaque accusamus magnam, recusandae nam amet molestiae
+                illum hic praesentium corrupti facere vitae a ut.
+            </p>
+            <h4 class="text-yellow-400 font-bold">Ezz</h4>
+        </div>
+
+        <div class="bg-[#065F46] text-white p-4 mb-5">
+            <p>
+                Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+                Minus unde veritatis distinctio dignissimos maxime quia
+                itaque accusamus magnam, recusandae nam amet molestiae
+                illum hic praesentium corrupti facere vitae a ut.
+            </p>
+            <h4 class="text-yellow-400 font-bold">jim</h4>
+        </div>
+
+        <div class="bg-[#065F46] text-white p-4 mb-5">
+            <p>
+                Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+                Minus unde veritatis distinctio dignissimos maxime quia
+                itaque accusamus magnam, recusandae nam amet molestiae
+                illum hic praesentium corrupti facere vitae a ut.
+            </p>
+            <h4 class="text-yellow-400 font-bold">kim</h4>
+        </div>
+
+    </section>
+
+    <!-- Newsletter -->
+    <section id="contact" class="text-center py-10 px-5">
+
+        <h2 class="text-3xl font-bold mb-7">
+            Join Our News Letter
+        </h2>
+
+        <p class="mb-4">
+            signn up our email newspaper to go on counts,update and more
+        </p>
+
+        <input
+            type="email"
+            class="border border-black rounded w-full md:w-4/5 p-3 mb-5"
+        >
+
+        <br>
+
+        <button class="bg-black text-white px-5 py-3 underline">
+            Subscribe
+        </button>
+
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#D1FAE5] p-8">
+
+        <h2 class="text-4xl font-bold mb-2">Greenden</h2>
+
+        <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit.
+            Aut quidem nihil doloremque
+        </p>
+
+        <p class="mt-2">@ greenden.com</p>
+
+    </footer>
+
+    <script>
+        lucide.createIcons();
+    </script>
+
+</body>
+</html>
